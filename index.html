@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengo Bread</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#fff8f0;
+            color:#333;
+        }
+
+        header{
+            background:#8B0000;
+            color:white;
+            padding:20px;
+            position:sticky;
+            top:0;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav h1{
+            font-size:32px;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+        }
+
+        nav ul li a:hover{
+            color:gold;
+        }
+
+        .hero{
+            height:90vh;
+            background-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.6);
+            padding:40px;
+            border-radius:20px;
+        }
+
+        .hero h2{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:22px;
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:15px 30px;
+            background:gold;
+            color:black;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:white;
+        }
+
+        section{
+            padding:70px 10%;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:40px;
+            color:#8B0000;
+            margin-bottom:40px;
+        }
+
+        .about{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:40px;
+            align-items:center;
+        }
+
+        .about img{
+            width:100%;
+            border-radius:20px;
+        }
+
+        .about-text p{
+            line-height:1.8;
+            margin-bottom:15px;
+            font-size:18px;
+        }
+
+        .products{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:white;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+            text-align:center;
+        }
+
+        .card-content h3{
+            color:#8B0000;
+            margin-bottom:10px;
+        }
+
+        .facts{
+            background:#8B0000;
+            color:white;
+        }
+
+        .facts-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:20px;
+            text-align:center;
+        }
+
+        .fact-box{
+            background:rgba(255,255,255,0.1);
+            padding:30px;
+            border-radius:20px;
+        }
+
+        .fact-box h2{
+            font-size:50px;
+            color:gold;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .gallery img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+            border-radius:20px;
+        }
+
+        iframe{
+            width:100%;
+            height:450px;
+            border-radius:20px;
+        }
+
+        .contact{
+            background:#f2e2d2;
+            text-align:center;
+        }
+
+        .contact p{
+            margin:10px 0;
+            font-size:18px;
+        }
+
+        footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:900px){
+
+            .about{
+                grid-template-columns:1fr;
+            }
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .hero h2{
+                font-size:40px;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+
+    <nav>
+
+        <h1>Mengo Bread</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h2>Freshly Baked Happiness</h2>
+
+        <p>
+            Welcome to Mengo Bread — the tastiest school-made bread in Uganda.
+        </p>
+
+        <a href="#products" class="btn">Explore Products</a>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+    <h2 class="section-title">About Mengo Bread</h2>
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec" alt="Bread">
+
+        <div class="about-text">
+
+            <p>
+                Mengo Bread is proudly associated with Mengo Senior School located in Nakulabye, Kampala.
+            </p>
+
+            <p>
+                Our bread is baked with care using quality ingredients to create the perfect taste.
+            </p>
+
+            <p>
+                Every loaf is prepared with freshness, teamwork and school pride.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="products">
+
+    <h2 class="section-title">Our Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73" alt="White Bread">
+
+            <div class="card-content">
+
+                <h3>Classic White Bread</h3>
+
+                <p>Soft and fluffy bread for breakfast.</p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" alt="Brown Bread">
+
+            <div class="card-content">
+
+                <h3>Brown Bread</h3>
+
+                <p>Healthy bread packed with energy.</p>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19" alt="Sweet Bread">
+
+            <div class="card-content">
+
+                <h3>Sweet Bread</h3>
+
+                <p>Golden sweet bread loved by students.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="facts">
+
+    <h2 class="section-title" style="color:white;">Fun Facts</h2>
+
+    <div class="facts-container">
+
+        <div class="fact-box">
+            <h2>100%</h2>
+            <p>Fresh Daily</p>
+        </div>
+
+        <div class="fact-box">
+            <h2>500+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="fact-box">
+            <h2>1</h2>
+            <p>Legendary School Bakery</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="gallery">
+
+    <h2 class="section-title">Bread Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0">
+
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f">
+
+        <img src="https://images.unsplash.com/photo-1579631542720-3a87824fff86">
+
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff">
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <p><strong>Location:</strong> Mengo Senior School, Nakulabye</p>
+
+    <p><strong>Email:</strong> mengobread@gmail.com</p>
+
+    <p><strong>Phone:</strong> +256 700 000000</p>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Mengo Bread | Designed by Khadi
+    </p>
+
+</footer>
+
+</body>
+</html>
